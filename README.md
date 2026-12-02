@@ -26,10 +26,10 @@ latest build holds.
 
 ## On Texel
 
-A Texel agent computer runs this image on 2, 4, or 8 vCPUs and is billed by the second in Texel
-credits. Open its terminal on texel.run from a laptop or a phone, or connect over SSH. Each agent
-signs in with your own account the first time you start it, and the agents keep running when you
-close the page.
+Texel agent computers are in testing. Each one runs this image on 2, 4, or 8 vCPUs and is billed
+by the second in Texel credits. Its terminal opens on texel.run from a laptop or a phone, and SSH
+works too. Each agent signs in with your own account the first time you start it, and the agents
+keep running when you close the page.
 
 ## Run it yourself
 
