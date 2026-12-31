@@ -1,6 +1,6 @@
 # Versions
 
-What a new Texel agent computer holds, from the build of 2026-12-30. Every build takes the newest release of each agent.
+What a new Texel agent computer holds, from the build of 2026-12-31. Every build takes the newest release of each agent.
 
 | Agent | Start it with | Version |
 | --- | --- | --- |
