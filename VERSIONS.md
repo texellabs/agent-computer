@@ -1,18 +1,18 @@
 # Versions
 
-What a new Texel agent computer holds, from the build of 2027-01-01. Every build takes the newest release of each agent.
+What a new Texel agent computer holds, from the build of 2027-01-02. Every build takes the newest release of each agent.
 
 | Agent | Start it with | Version |
 | --- | --- | --- |
 | Claude Code | `claude` | 2.1.358 (Claude Code) |
 | Codex | `codex` | codex-cli 0.180.0 |
 | OpenCode | `opencode` | 1.19.6 |
-| OpenClaw | `openclaw` | OpenClaw 2026.12.26 (2272609) |
+| OpenClaw | `openclaw` | OpenClaw 2026.12.27 (b93f6a2) |
 | DeepSeek Harness | `dsh` | 0.4.0-rc.2 |
-| Hermes Agent | `hermes` | Hermes Agent v1.1.2 (2026.9.24) · stable · local d8778557d325 |
+| Hermes Agent | `hermes` | Hermes Agent v1.1.3 (2027.1.1) · stable · local 2973acab88a1 |
 | browser-use | `browser-use` | browser-use 1.0.12 (browser-harness 0.1.16) |
 | Claude Agent SDK | `import claude_agent_sdk` in Python | 0.2.205 |
-| Texel skill | Claude Code, Codex, OpenCode, OpenClaw, and Hermes Agent load it | 1.1.0 |
+| Texel skill | Claude Code, Codex, OpenCode, OpenClaw, and Hermes Agent load it | 1.1.1 |
 
 | Base | Version |
 | --- | --- |
